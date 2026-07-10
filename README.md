@@ -1,0 +1,1 @@
+Hi! this is a website to show off my font i made called schematific!On my website you can test out the font in different sizes and type whayever you want! you can also download the ttf and otf version of the font! the website i also tried to make it look like a pcb with copper! idk if i did it well.
