@@ -1,0 +1,71 @@
+@font-face {
+            font-family: 'schematic';
+            src: url('Schematific.ttf') format('truetype');
+            font-display: swap; 
+
+        }
+        @font-face {
+            font-family: 'neon';
+            src: url("neon.ttf") format('truetype');
+            font-display:swap;
+        }
+        div {
+            text-align:center;
+            text-shadow: -1.1px 0px #726a5d  ;
+            color:#FEE7BF 
+        }
+        body {
+        background-color:#006c0a;
+        min-width: -3000px;
+        
+        }
+        a {
+            color: #d5c2a1;
+            font-family: 'neon';
+            font-size:5vw;
+            text-decoration: none;
+        }
+       
+        a:hover {
+            color:#FEE7BF;
+            font-size:6vw
+        }
+        .pcb {
+            outline-style:solid;
+            outline-offset: 10px;
+            outline-color: #FEE7BF;
+            outline-width: 3px;
+        }
+        button {
+            outline-style: solid;
+            outline-color: #FEE7BF;
+            outline-width: 2px;
+            font-family:'Courier New';
+            font-size:clamp(50px, 3vw, 70px);
+            margin-right:2vw;
+            margin-top:clamp(20px, 3vh, 60px);
+        }
+        input {
+            background-color: #004707;
+            outline-style: outset;
+            outline-color:#FEE7BF;
+            outline-width: 2px;
+            width:75vw;
+            height:11vh;
+            font-family: 'Courier New';
+            font-size: 11vh;
+        }
+        input:focus {
+            background-color: #004707;
+            outline-style: solid;
+            outline-color:transparent;
+            outline-width: 0px;
+        }
+        .on {
+            background-color:#00610a;
+            color:#d7c4a4
+        }
+        .off {
+            color:#FEE7BF;
+            background-color:#004707;
+        }

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>test&preview</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body><div style="text-align: center;">
+        <div id="jenny" style="font-family: schematic; overflow-wrap:break-word;">hello</div>
+        <div id="selected" style="font-size:40px">selected: 200px</div>
+       <input type="text" id="doorknob"><br>
+        <button id="25px" onclick="px25()">25px</button><button id="50px" onclick="px50()">50px</button><button id="100px" onclick="px100()">100px</button><button id="125px" onclick="px125()">125px</button><button id="200px" onclick="px200()">200px</button><button id="300px" onclick="px300()">300px</button><button id="400px" onclick="px400()">400px</button>
+        
+        <script>
+            const but1 = document.getElementById("25px");
+            const but2 = document.getElementById("50px");
+            const but3 = document.getElementById("100px")
+            const but4 = document.getElementById("125px")
+            const but5 = document.getElementById("200px")
+            const but6 = document.getElementById("300px")
+            const but7 = document.getElementById("400px")
+            document.getElementById("jenny").textContent = "ABCDEFGHIJKLMOPQRSTUVWXYZ\'\"\!?"
+            document.getElementById("jenny").style.fontSize = "200px"
+            let fontsize = 200
+            let textcontent =""
+            document.getElementById("")
+            const inputsource = document.getElementById("doorknob")
+            let touched = false
+               inputsource.addEventListener("click", () => {
+                touched = true
+            },{once:true})
+            
+            let inputcontent = ""
+            setInterval(() => {
+                if (touched === true) {
+                inputcontent = document.getElementById("doorknob").value 
+                textcontent = document.getElementById("doorknob").value
+                document.getElementById("jenny").textContent = inputcontent
+                if (inputcontent === "") {document.getElementById("jenny").textContent = "put some text here!"}}
+                document.getElementById("selected").textContent = ` selected: ${fontsize}px`
+
+                if(fontsize === (25)) {document.getElementById("25px").className = "on"} else {document.getElementById("25px").className = "off"}
+                if(fontsize === (50)) {document.getElementById("50px").className = "on"} else {document.getElementById("50px").className = "off"}
+                if(fontsize === (100)) {document.getElementById("100px").className = "on"} else {document.getElementById("100px").className = "off"}
+                if(fontsize === (125)) {document.getElementById("125px").className = "on"} else {document.getElementById("125px").className = "off"}
+                if(fontsize === (200)) {document.getElementById("200px").className = "on"} else {document.getElementById("200px").className = "off"}
+                if(fontsize === (300)) {document.getElementById("300px").className = "on"} else {document.getElementById("300px").className = "off"}
+                if(fontsize === (400)) {document.getElementById("400px").className = "on"} else {document.getElementById("400px").className = "off"}
+            },50)
+            function px25() {
+                fontsize=25
+                document.getElementById("jenny").style.fontSize = fontsize+"px"
+            }
+            function px50() {
+                fontsize=50
+                document.getElementById("jenny").style.fontSize = fontsize+"px"
+            }
+            function px100() {
+                fontsize=100
+                document.getElementById("jenny").style.fontSize = fontsize+"px"
+            }
+            function px125() {
+                fontsize=125
+                document.getElementById("jenny").style.fontSize = fontsize+"px"
+            }
+            function px200() {
+                fontsize=200
+                document.getElementById("jenny").style.fontSize =fontsize+"px"
+            }
+            function px300() {
+                fontsize=300
+                document.getElementById("jenny").style.fontSize =fontsize+"px"
+            }
+            function px400() {
+                fontsize=400
+                document.getElementById("jenny").style.fontSize =fontsize+"px"
+            }
+        </script><br>
+        <br><a href="index.html" style="margin-top:200px">go home</a>
+     </div></body>
+</html>
